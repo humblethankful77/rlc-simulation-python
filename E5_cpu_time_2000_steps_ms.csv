@@ -1,0 +1,5 @@
+method,evals_per_step,cpu_ms_median
+Euler,1,1.061942000092131
+Feynman-Newton (lagged),1,0.9775159999207972
+Feynman-Newton (centered),1,0.891749499942307
+RK4,4,3.5034689999520197
